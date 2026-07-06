@@ -197,7 +197,7 @@ export default function App() {
     {
       category: "Programming Languages",
       icon: <Terminal className="skill-category-icon" size={24} />,
-      skills: ["Python", "SQL", "Java"]
+      skills: ["Python", "SQL"]
     },
     {
       category: "Web Technologies",
@@ -237,7 +237,7 @@ export default function App() {
     {
       category: "Development Concepts",
       icon: <GitMerge className="skill-category-icon" size={24} />,
-      skills: ["Full Stack Development", "REST APIs", "OOP Concepts"]
+      skills: ["Full Stack Development", "REST APIs"]
     },
     {
       category: "Software Testing",
@@ -452,7 +452,7 @@ export default function App() {
                 <TypingEffect />
               </div>
               <p className="hero-description">
-                Aspiring Software Developer with solid foundations in Python, Java, SQL, HTML, CSS, and JavaScript.
+                Aspiring Software Developer with solid foundations in Python, SQL, HTML, CSS, and JavaScript.
                 Experienced in software testing, automated data pipelines, and machine learning analytics. Skilled in developing efficient solutions, working with databases, and collaborating to build robust applications.
               </p>
               <div className="hero-cta">
@@ -463,7 +463,7 @@ export default function App() {
                   Print / Download CV <Download size={18} />
                 </button>
                 <a
-                  href="https://www.linkedin.com/in/antropravin"
+                  href="https://www.linkedin.com/in/antropravin2223"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-icon"
@@ -544,7 +544,7 @@ export default function App() {
                 <Star className="strength-icon" size={20} />
                 <div className="strength-details">
                   <h4>Dynamic Continuous Learner</h4>
-                  <p>Equipped with broad software development knowledge spanning Python, Java, SQL, Full Stack concepts, and Tableau analytics.</p>
+                  <p>Equipped with broad software development knowledge spanning Python, SQL, Full Stack concepts, and Tableau analytics.</p>
                 </div>
               </div>
             </div>
@@ -842,7 +842,7 @@ export default function App() {
                 </div>
                 <div className="contact-method-details">
                   <h4>LinkedIn</h4>
-                  <p><a href="https://www.linkedin.com/in/antropravin" target="_blank" rel="noopener noreferrer">linkedin.com/in/antropravin</a></p>
+                  <p><a href="https://www.linkedin.com/in/antropravin2223" target="_blank" rel="noopener noreferrer">linkedin.com/in/antropravin2223</a></p>
                 </div>
               </div>
             </div>
@@ -950,7 +950,7 @@ export default function App() {
             <p>&copy; {new Date().getFullYear()} Antro Pravin L. All rights reserved. Created in pair programming with Antigravity.</p>
             <div className="footer-socials">
               <a
-                href="https://www.linkedin.com/in/antropravin"
+                href="https://www.linkedin.com/in/antropravin2223"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-icon"
